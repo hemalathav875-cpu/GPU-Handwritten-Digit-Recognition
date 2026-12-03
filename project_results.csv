@@ -1,0 +1,8 @@
+Metric,Value
+Test Accuracy,97.91%
+Total Test Images,10000
+Correct Predictions,9791
+Incorrect Predictions,209
+CPU Training Time,17.38 seconds
+GPU Training Time,14.48 seconds
+GPU Speedup,1.20x
